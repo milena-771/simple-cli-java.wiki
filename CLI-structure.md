@@ -15,15 +15,10 @@ Commands are usually represented as **verbs** and programs as **nouns** (as they
 
 ### Options
 
-Options are named parameters that can be passed to a command and are represented by key-value pairs.
-Unlike positional arguments, their position is not important.
-Options are usually (not always) used to represent optional parameters. In most cases, if a parameter is required, a positional argument is the best way to go.
-Some options have aliases, which are short versions of the same option, easier to type and remember. They're usually identified by a single dash prefix.
-exemple : mycli -h
-Options that don't require a value are often called Flags. They are boolean, meaning their presence indicates "true" and their absence "false".
-exemple: git push --force
-Resources
-https://www.tutorialspoint.com/command-line-interpreters
-https://techcult.com/what-is-a-command-line-interpreter/
-https://www.pcmag.com/encyclopedia/term/command-line
-https://dev.to/paulasantamaria/command-line-interfaces-structure-syntax-2533#11-structure
+* Options are **named parameters** that can be passed to a command and are represented by **key-value pairs.**
+* Unlike positional arguments, their position is not important.
+* Options are usually (not always) used to represent **optional** parameters. In most cases, if a parameter is required, a positional argument is the best way to go.
+* Some options have **aliases**, which are short versions of the same option, easier to type and remember. They're usually identified by a single dash prefix.<br>
+exemple : `mycli -h`
+* Options that don't require a value are often called **Flags**. They are **boolean**, meaning their presence indicates "true" and their absence "false".<br>
+exemple: `git push --force`
